@@ -1,5 +1,5 @@
-"Location","Underweight (BMI 12.0-18.4)","Normal Weight (BMI  18.5-24.9)","Overweight (BMI 25.0-29.9)","Obese (BMI 30-39.9)","Severely Obese (BMI of 40 or Higher)",Footnotes
-"United States","0.021","0.301","0.347","0.274","0.057","1"
+"Location","Underweight (BMI 12.0-18.4)","Normal Weight (BMI  18.5-24.9)","Overweight (BMI 25.0-29.9)","Obese (BMI 30-39.9)","Severely Obese (BMI of 40 or Higher)"
+"United States","0.021","0.301","0.347","0.274","0.057"
 "Alabama","0.018","0.256","0.337","0.320","0.069"
 "Alaska","0.019","0.299","0.342","0.274","0.066"
 "Arizona","0.022","0.303","0.342","0.275","0.058"
@@ -54,6 +54,3 @@
 "Guam","NSD","0.285","0.294","0.367","0.035"
 "Puerto Rico","0.021","0.255","0.363","0.301","0.061"
 "U.S. Virgin Islands","NSD","0.279","0.315","0.282","0.095"
-
-Footnotes
-"1. US totals exclude data from the territories."
