@@ -1,5 +1,4 @@
-﻿"Title: Distribution of Body Mass Index Among Adults | KFF State Health Facts"
-"Timeframe: 2022"
+﻿"Timeframe: 2022"
 "Location","Underweight (BMI 12.0-18.4)","Normal Weight (BMI  18.5-24.9)","Overweight (BMI 25.0-29.9)","Obese (BMI 30-39.9)","Severely Obese (BMI of 40 or Higher)"
 "Alabama","0.016","0.239","0.346","0.331","0.068"
 "Alaska","0.014","0.292","0.378","0.261","0.054"
@@ -52,15 +51,4 @@
 "West Virginia","0.019","0.232","0.343","0.321","0.086"
 "Wisconsin","0.014","0.266","0.348","0.306","0.066"
 "Wyoming","0.016","0.282","0.367","0.283","0.052"
-
-"Notes"
-"Data based on the Behavioral Risk Factor Surveillance System, an ongoing, state-based, random-digit-dialed telephone survey of non-institutionalized civilian adults aged 18 years and older. Information about the BRFSS is available at [http://www.cdc.gov/brfss/index.html](http://www.cdc.gov/brfss/index.html)."
-
-"Sources"
-"KFF analysis of the Centers for Disease Control and Prevention (CDC)'s 2021-2025 Behavioral Risk Factor Surveillance System (BRFSS)."
-
-"Definitions"
-"*NSD*: Estimates are not provided if the relative standard error exceeds 30% or if the denominator is based on fewer than 50 respondents in the unweighted sample."
-"U.S. Virgin Islands is only included in BRFSS in 2023 and 2024."
-
 
